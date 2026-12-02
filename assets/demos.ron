@@ -1,8 +1,8 @@
-// The demos, in order. See README.md for how effects are written.
 (
     start: "supernova",
     scenes: [
         "supernova",
+        "dancing",
         "cluster",
         "cloud",
         "keyframes",

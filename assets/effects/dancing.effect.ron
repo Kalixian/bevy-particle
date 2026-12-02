@@ -1,0 +1,130 @@
+(
+    space: (capacity: 940000),
+    render: (blend: Additive, softness: 0.073, stretch: 0.00096),
+    gravity: (strength: 4.0, softening: 6.0, method: BarnesHut, theta: 0.5),
+    attractor: (strength: Constant(900000.0), max_accel: Constant(2900.0)),
+    modifiers: [Drag(Constant(0.1))],
+    emitters: [
+        (
+            position: (-19.0, -325.0),
+            motion: (
+                position: (
+                    clock: Time,
+                    repeat: PingPong,
+                    keys: [
+                        (time: 0.13, value: (401.0, -326.0), ease: Smooth),
+                        (time: 2.09, value: (78.0, -274.0)),
+                        (time: 3.28, value: (-141.0, -321.0)),
+                        (time: 5.0, value: (-359.0, -322.0)),
+                    ],
+                ),
+            ),
+            source: Inline((
+                emitter: (
+                    rate: 55000.0,
+                    spawn: Ellipse(radii: (11.0, 9.0)),
+                    speed: (from: 70.0, to: 80.0),
+                    angle: (from: 1.5184366, to: 1.902409),
+                    radius: (from: 0.5, to: 0.6),
+                    mass_per_radius: 1.5,
+                    red: (from: 3.0, to: 3.0),
+                    green: (from: 0.0, to: 0.0),
+                    blue: (from: 0.0, to: 0.0),
+                    alpha: (from: 0.3, to: 0.5),
+                    gravity: true,
+                ),
+                tracks: (
+                    angle: (
+                        clock: Time,
+                        repeat: PingPong,
+                        keys: [
+                            (time: 0.0, value: (1.5166912, 1.6493362)),
+                            (time: 3.41, value: (1.8168879, 1.9146262)),
+                        ],
+                    ),
+                ),
+            )),
+        ),
+        (
+            position: (-19.0, -325.0),
+            motion: (
+                position: (
+                    clock: Time,
+                    repeat: PingPong,
+                    keys: [
+                        (time: 0.13, value: (401.0, -326.0), ease: Smooth),
+                        (time: 2.09, value: (123.0, -316.0)),
+                        (time: 3.28, value: (-159.0, -280.0)),
+                        (time: 5.0, value: (-359.0, -322.0)),
+                    ],
+                ),
+            ),
+            source: Inline((
+                emitter: (
+                    rate: 55000.0,
+                    spawn: Ellipse(radii: (11.0, 9.0)),
+                    speed: (from: 70.0, to: 80.0),
+                    angle: (from: 1.5184366, to: 1.902409),
+                    radius: (from: 0.5, to: 0.6),
+                    mass_per_radius: 1.6,
+                    red: (from: 0.0, to: 0.0),
+                    green: (from: 3.0, to: 3.0),
+                    blue: (from: 0.24183664, to: 0.24183664),
+                    alpha: (from: 0.3, to: 0.6),
+                    gravity: true,
+                ),
+                tracks: (
+                    angle: (
+                        clock: Time,
+                        repeat: PingPong,
+                        keys: [
+                            (time: 0.0, value: (1.5166912, 1.6493362)),
+                            (time: 3.41, value: (1.8168879, 1.9146262)),
+                        ],
+                    ),
+                ),
+            )),
+        ),
+        (
+            position: (-19.0, -325.0),
+            motion: (
+                position: (
+                    clock: Time,
+                    repeat: PingPong,
+                    keys: [
+                        (time: 0.13, value: (385.0, -267.0), ease: Smooth),
+                        (time: 2.09, value: (117.0, -295.0)),
+                        (time: 3.28, value: (-151.0, -302.0)),
+                        (time: 5.0, value: (-392.0, -278.0)),
+                    ],
+                ),
+            ),
+            source: Inline((
+                emitter: (
+                    rate: 55000.0,
+                    spawn: Ellipse(radii: (11.0, 9.0)),
+                    speed: (from: 70.0, to: 80.0),
+                    angle: (from: 1.5184366, to: 1.902409),
+                    radius: (from: 0.5, to: 0.6),
+                    mass_per_radius: 1.6,
+                    red: (from: 0.0, to: 0.0),
+                    green: (from: 1.3905668, to: 1.3905668),
+                    blue: (from: 3.0, to: 3.0),
+                    alpha: (from: 0.3, to: 0.6),
+                    spin: (from: 0.0, to: 8.901179),
+                    gravity: true,
+                ),
+                tracks: (
+                    angle: (
+                        clock: Time,
+                        repeat: PingPong,
+                        keys: [
+                            (time: 0.0, value: (1.5166912, 1.6493362)),
+                            (time: 3.41, value: (1.8168879, 1.9146262)),
+                        ],
+                    ),
+                ),
+            )),
+        ),
+    ],
+)
